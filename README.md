@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="187" height="190" alt="Screenshot 2026-12-04 090222" src="https://github.com/user-attachments/assets/7dd6262d-531d-4f1c-a409-0c2c57408e49" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +58,16 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="520" height="196" alt="Screenshot 2026-12-04 090335" src="https://github.com/user-attachments/assets/da1ee2e3-6391-4612-a4fe-506ee72b91c9" />
+<img width="525" height="175" alt="Screenshot 2026-12-04 090323" src="https://github.com/user-attachments/assets/820ae349-be93-4a38-b33f-1e299be51719" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
+<img width="540" height="198" alt="Screenshot 2026-12-04 090439" src="https://github.com/user-attachments/assets/838d75c2-acb0-49f4-8c3d-bebdda45edf7" />
+<img width="528" height="161" alt="Screenshot 2026-12-04 090420" src="https://github.com/user-attachments/assets/2e5c1321-b30b-4f49-aa9f-d61fec281d65" />
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
@@ -71,47 +75,16 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 **Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
 
-### A. Positive displacement of core
+<img width="515" height="255" alt="Screenshot 2026-12-04 090729" src="https://github.com/user-attachments/assets/00f22574-5e94-4b12-81a1-36132f625fe3" />
 
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-### B. Negative displacement of core
-
-| S. No. | Displacement x (mm) | Output voltage Vo (V) |
-|:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
-
-## FORMULA
-
-- **Sensitivity S = ΔVo / Δx (V/mm)**
-
-ΔVo – change in output voltage; Δx – corresponding change in core displacement.
 
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
 
-*[ Paste / draw the displacement vs output voltage graph here ]*
+<img width="230" height="238" alt="Screenshot 2026-12-04 090511" src="https://github.com/user-attachments/assets/90cf5960-f396-4770-a817-a54daf992724" />
+<img width="217" height="205" alt="Screenshot 2026-12-04 090527" src="https://github.com/user-attachments/assets/5f9d22d3-7610-46fb-a634-d4ea06e7d700" />
+
 
 **Figure 4:** LVDT characteristics
 
